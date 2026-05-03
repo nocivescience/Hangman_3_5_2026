@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>El Colgado - TS Edition</title>
+    <style>
+        body { font-family: sans-serif; display: flex; flex-direction: column; align-items: center; background: #222; color: white; }
+        #palabra-display { font-size: 2rem; letter-spacing: 1rem; margin: 20px; font-family: monospace; }
+        #letras-usadas { color: #aaa; margin: 10px; }
+        canvas { background: #eee; border-radius: 8px; }
+    </style>
+</head>
+<body>
+    <h1>El Colgado</h1>
+    <canvas id="ahorcado" width="200" height="250"></canvas>
+    <div id="palabra-display">_ _ _ _ _</div>
+    <div id="letras-usadas">Letras: </div>
+    <div id="mensaje"></div>
+    <script type="module" src="dist/index.js"></script>
+</body>
+</html>
